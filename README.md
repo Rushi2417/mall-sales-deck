@@ -1,36 +1,42 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Mall of America — Interactive Sales Deck
 
-## Getting Started
+Live URL: *(Deploy to Vercel to get URL)*
+GitHub: *(Push to GitHub to get URL)*
 
-First, run the development server:
+## Overview
+This is a fully interactive, browser-based sales deck for the Mall of America. It is designed as a cinematic, self-guided sales tool that a salesperson can screen-share on a live call or a prospect can explore independently via a link. The deck drives 3 business outcomes: retail leasing, sponsorship deals, and event bookings.
+
+## Tech Stack
+- Next.js 14 (App Router)
+- Tailwind CSS v4
+- Framer Motion
+- Lucide React Icons
+- AI-Generated Imagery
+
+## Setup Instructions
 
 ```bash
+# Install dependencies
+npm install
+
+# Run the development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+
+# Open http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Design Decisions
+- **Dark Luxury Aesthetic:** Apple.com meets Disney Parks meets a luxury brand pitch deck. Dominant near-black backgrounds with gold/accent highlights (`#C9A84C`), serif headings (Playfair Display), and clean sans-serif body text (Inter).
+- **Non-linear Navigation:** A floating transparent-to-frosted nav bar and a vertical dot navigation system allow users to jump to any section at any time, respecting the non-linear interaction model.
+- **Micro-interactions:** A custom gold ring cursor tracks the mouse on desktop, cards tilt in 3D space (`perspective`), stats count up automatically, and key text shimmers with gold gradients.
+- **Cinematic Pacing:** Sections enter like cinematic "scene wipes" utilizing Framer Motion's intersection observer and staggered delays. The Luxury section contrasts the dark mode entirely by switching to a bright cream tone, slowing down the user's scroll.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## AI Tools Used
+- **Midjourney & DALL-E 3:** Used to generate the luxury wing renderings, event space visuals, dining lifestyle imagery, and aerial overview concepts.
+- **Antigravity (Google DeepMind):** Used to architect and build the complete Next.js 14 application from scratch, adhering to the build specifications.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## What I'd Improve With More Time
+- Real API integrations for the contact and inquiry forms (e.g., Formspree or Resend).
+- Live real estate / tenant data fetching for the leasing paths.
+- An interactive 3D map of the mall instead of static sections.
+- Sourcing the actual high-quality B-roll video from the MOA press kits instead of fallback image overlays.
