@@ -17,12 +17,12 @@ export function ContactForm({ initialInterest = "", onSubmitSuccess }: ContactFo
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     setIsSubmitting(true);
-    
+
     const formData = new FormData(e.currentTarget);
 
     try {
       // Replace this URL with your actual Formspree endpoint
-      const response = await fetch("https://formspree.io/f/YOUR_FORM_ID_HERE", {
+      const response = await fetch("https://formspree.io/f/xeenkaga", {
         method: "POST",
         body: formData,
         headers: {
@@ -57,7 +57,7 @@ export function ContactForm({ initialInterest = "", onSubmitSuccess }: ContactFo
 
   if (isSuccess) {
     return (
-      <motion.div 
+      <motion.div
         initial={{ opacity: 0, scale: 0.9 }}
         animate={{ opacity: 1, scale: 1 }}
         className="flex flex-col items-center justify-center py-12 text-center"

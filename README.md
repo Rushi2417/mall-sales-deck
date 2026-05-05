@@ -1,7 +1,7 @@
 # Mall of America — Interactive Sales Deck
 
-Live URL: *(Deploy to Vercel to get URL)*
-GitHub: *(Push to GitHub to get URL)*
+Live URL: https://mall-sales-deck-lake.vercel.app/deck
+GitHub: https://github.com/Rushi2417/mall-sales-deck
 
 ## Overview
 This is a fully interactive, browser-based sales deck for the Mall of America. It is designed as a cinematic, self-guided sales tool that a salesperson can screen-share on a live call or a prospect can explore independently via a link. The deck drives 3 business outcomes: retail leasing, sponsorship deals, and event bookings.
@@ -10,8 +10,9 @@ This is a fully interactive, browser-based sales deck for the Mall of America. I
 - Next.js 14 (App Router)
 - Tailwind CSS v4
 - Framer Motion
+- Vercel Deployment & Analytics
+- Formspree (Backend Lead Capture)
 - Lucide React Icons
-- AI-Generated Imagery
 
 ## Setup Instructions
 
@@ -36,7 +37,6 @@ npm run dev
 - **Antigravity (Google DeepMind):** Used to architect and build the complete Next.js 14 application from scratch, adhering to the build specifications.
 
 ## What I'd Improve With More Time
-- Real API integrations for the contact and inquiry forms (e.g., Formspree or Resend).
-- Live real estate / tenant data fetching for the leasing paths.
-- An interactive 3D map of the mall instead of static sections.
+- Live real estate / tenant data fetching for the leasing paths using a headless CMS.
+- An interactive 3D WebGL map of the mall instead of static sections.
 - Sourcing the actual high-quality B-roll video from the MOA press kits instead of fallback image overlays.
