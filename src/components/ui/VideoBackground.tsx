@@ -39,8 +39,8 @@ export function VideoBackground({
         <div className="absolute inset-0 bg-gradient-to-br from-primary via-surface-2 to-primary animate-pulse-slow" />
       )}
 
-      {/* Poster image while loading */}
-      {!isVideoLoaded && poster && !error && (
+      {/* Poster image fallback (shows while loading OR if video errors) */}
+      {(!isVideoLoaded || error) && poster && (
         <Image
           src={poster}
           alt="Background placeholder"
